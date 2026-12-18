@@ -1,0 +1,2 @@
+<34>1 2026-12-17T18:00:00Z lab-linux-01 sshd 123 - - Failed password for lab-user from 192.0.2.10 port 22 ssh2
+<34>1 2026-12-17T18:01:00Z lab-fw-01 firewall 1 - - DROP SRC=198.51.100.20 DST=192.0.2.50 DPT=443

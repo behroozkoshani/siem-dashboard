@@ -1,0 +1,6 @@
+[
+ {"id":"failed-logins","name":"Repeated failed logins","event_type":"auth_failure","threshold":5,"window_seconds":300,"group_by":["source_ip","username","host"],"severity":"high","risk":70},
+ {"id":"success-after-failures","name":"Successful login after repeated failures","event_type":"auth_failure","then":"auth_success","threshold":5,"window_seconds":300,"group_by":["source_ip","username","host"],"severity":"critical","risk":90},
+ {"id":"many-ports","name":"Firewall activity across many ports","event_type":"firewall_deny","threshold":10,"distinct":"destination_port","window_seconds":60,"group_by":["source_ip","destination_ip"],"severity":"high","risk":75},
+ {"id":"ids-alert","name":"IDS signature alert","event_type":"ids_alert","threshold":1,"window_seconds":300,"group_by":["source_ip","host"],"severity":"high","risk":80}
+]

@@ -1,0 +1,3 @@
+{"timestamp":"2026-12-17T18:00:00Z","source":"application","host":"lab-app-01","source_ip":"192.0.2.10","username":"lab-user","event_type":"auth_failure","severity":"medium","message":"Synthetic authentication failure","synthetic":true}
+{"timestamp":"2026-12-17T18:01:00Z","source":"firewall","host":"lab-fw-01","source_ip":"198.51.100.20","destination_ip":"192.0.2.50","destination_port":443,"event_type":"firewall_deny","severity":"medium","message":"Synthetic deny","synthetic":true}
+{"timestamp":"2026-12-17T18:02:00Z","source":"ids","host":"lab-ids-01","source_ip":"203.0.113.20","event_type":"ids_alert","severity":"high","message":"Synthetic IDS alert","synthetic":true}
