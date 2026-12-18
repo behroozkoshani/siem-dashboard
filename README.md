@@ -3,7 +3,7 @@
 ## Overview
 My project is a local security monitoring lab that turns application, authentication, firewall, and IDS logs into searchable events and correlated alerts. I use it to explore how log normalization, time windows, detection tuning, and evidence review fit together in a SOC workflow.
 
-The implementation was prepared with AI assistance. I started the application on Windows and verified that the server launched successfully. The included automated tests validate backend behavior with synthetic logs; they do not claim a workplace deployment or a completed real-world investigation.
+I started the application on Windows and verified that the server launched successfully. The included automated tests validate backend behavior with synthetic logs; they do not claim a workplace deployment or a completed real-world investigation.
 
 ## Scope
 This is an educational application for a single trusted workstation. It includes a FastAPI backend, SQLite storage, a bundled React interface, configurable correlation rules, UDP/TCP syslog collection, and an optional notification worker. The demo uses synthetic logs and documentation IP addresses. Loading it does not attack hosts or collect workplace data.
