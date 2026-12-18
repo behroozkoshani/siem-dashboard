@@ -1,0 +1,61 @@
+{
+  "generated_at_utc": "2026-12-18T03:31:31.166723+00:00",
+  "application_source_ref": "f43decbf64996af14c83b13bb3644298044df6b2",
+  "environment": {
+    "os": "Linux",
+    "python": "3.12.16",
+    "packages": {
+      "fastapi": "0.141.1",
+      "uvicorn": "0.52.1",
+      "httpx": "0.28.1"
+    }
+  },
+  "mode": "In-process FastAPI TestClient with temporary SQLite database; synthetic input only",
+  "tests_exit_code": 0,
+  "frontend_build_exit_code": 0,
+  "observed": {
+    "events": 140,
+    "alerts": 4,
+    "critical_evidence_events": 7,
+    "duplicate_events_skipped": 140,
+    "csv_rows": 7
+  },
+  "source_sha256": {
+    "frontend/app.jsx": "b03707f10a5d967dc1b34dbdbc2e3b6a89422e9d4a1378d8d40c5b5f74033150",
+    "package-lock.json": "bad2eaea3b08d210e9ae1217ca2210f867bd64acbfc1f9e4389c3297e399431a",
+    "package.json": "1b6c32c47a0d02c0591123898fd3d3e661a86d02c005b4c651652240f60c364b",
+    "requirements.txt": "e4c3d99443793e7d829f8ffd132d4b53ebcaf3297ba59902d069697ebdc063fd",
+    "rules.json": "9d204cb2a4344e3dda24df202713b3556558461d277ef13bad8f2c5f5e6c13a8",
+    "scripts/capture_evidence.py": "f2b8ced40fa74278ffeca538e435e9a9eb2156ded20b7930defa385904087029",
+    "siem/__init__.py": "417a60944bfbd5936cb7b6b7fb9bac3a89ffd14b49e13dde02a4f9fbd5896e3e",
+    "siem/app.py": "a0182b965be3a8e1cf863eb8ab0c695dfb791e776e2b1fec333be44605f75da8",
+    "siem/collector.py": "458ae7bdde4b64a3780a31d81e8b5731ba9cbadab4b6234409a7c80a176d2162",
+    "siem/demo.py": "eb070634c6398a54fe724ea89ce0bca72808e6105aee5beccd7798ccf818cad2",
+    "siem/import_file.py": "6715399d5dc4e769f29621c2b9a3429238c9e3fc1a42338afa1aee25717fabfe",
+    "siem/notify.py": "c8a2e37d11b5d1b3c316a8ad012669679a7442ed1da4be8365a97cbd48ea8957",
+    "siem/parsers.py": "5a6b85254c973e5da1c1cffbe01729f8bad83276c127cd19e672a67f5c84cd41",
+    "siem/store.py": "c1bf0ef9b97506a64f499579412251271253a7b177a7771b205d5177fb257c44",
+    "static/index.html": "475a356de860ef95e1b427444ba2542532c6fe0ed83d41193017289e6e9957ab",
+    "static/styles.css": "947645ce48f53dbb900c4d0c895ca9981028a4ab7577f717b66d541cd893768f",
+    "tests/test_siem.py": "a66243577675c8d6cc1d90f8f7b7ab5c2f228e4ed2402c09bd3620b851ce8b8f"
+  },
+  "artifact_sha256": {
+    "access-control.json": "547903f832940fa5d2305dbfa43511613d9528e04ffdcd847abb63d8ba41203a",
+    "alerts.json": "49c9f46ddfceb19631aaa2ae94a947ed40930ea8d777060041dd733ad4fc5d8f",
+    "critical-alert-events.csv": "a0497b388702ea3fe29414d498b32c8e64a27a1b96dd8bd6f00271da1f2366f0",
+    "critical-alert-events.json": "31e09174fcdbba68914afcd4070e99d1c4efc7da9ded596259809da89dc41983",
+    "demo-input.jsonl": "4d32eae8a0da77a38f71a6e12a8a6f4ec7911e84f0ac372a8e70f118ae65d184",
+    "duplicate-replay.json": "066758cea01e74caef8d1f97bb5d503cc731630f58bb82cdecace9d8bcad70d5",
+    "frontend-build.txt": "68f656085c105db47a9a6260f6c7a6b871e25dceb8b394c30a32081a7542c3b2",
+    "ingestion.json": "3abe170159e2c6a07a6da54df5d5f03d1c32ada4ea475154e24b7874e349c8bd",
+    "source-ip-pivot.json": "8f82bd55d9957c4f69118da0c71fffd8411b8350bd6a96d5ba901ded3511b161",
+    "summary.json": "6fb860ca78146e2fc1852b4d5078c2bee6052e188f5a4b7a2f9eba2aa1a0eeb4",
+    "test-run.txt": "f40d86d8008f972247df49771aba6ae43ab10025c0a1ef95214e6e29a5a169de",
+    "triage.json": "2eab505533db8c0705561170cc6ff274849b8981462128ae429b203fa988719f"
+  },
+  "limitations": [
+    "No browser screenshot or end-to-end UI check",
+    "No live external notification delivery",
+    "No production compromise or monitoring claim"
+  ]
+}

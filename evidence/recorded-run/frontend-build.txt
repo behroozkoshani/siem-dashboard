@@ -1,0 +1,12 @@
+Command: npm run build
+Exit code: 0
+
+
+> siem-dashboard@1.0.0 build
+> esbuild frontend/app.jsx --bundle --minify --outfile=static/app.js --define:process.env.NODE_ENV="\"production\""
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+  static/app.js  239.4kb
+
+⚡ Done in 39ms

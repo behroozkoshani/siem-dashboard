@@ -1,0 +1,21 @@
+{
+  "id": 2,
+  "rule_id": "success-after-failures",
+  "name": "Successful login after repeated failures",
+  "group_key": "[\"198.51.100.23\", \"lab-admin\", \"lab-linux-01\"]",
+  "timestamp": "2026-12-18T03:30:42.000+00:00",
+  "last_seen": "2026-12-18T03:30:42.000+00:00",
+  "severity": "critical",
+  "risk": 90,
+  "event_ids": [
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127
+  ],
+  "status": "investigating",
+  "note": "Automated synthetic-lab exercise: six failed logins followed by one success for lab-admin on lab-linux-01 from 198.51.100.23. Pattern merits review; it is not proof of compromise. In production, validate with the account owner and inspect endpoint and post-login session activity."
+}

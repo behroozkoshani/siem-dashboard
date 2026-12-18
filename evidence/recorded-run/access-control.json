@@ -1,0 +1,5 @@
+{
+  "no_key_read_events": 401,
+  "collector_read_events": 403,
+  "analyst_ingest": 403
+}

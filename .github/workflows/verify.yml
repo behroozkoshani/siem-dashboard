@@ -1,0 +1,39 @@
+name: Verify SIEM lab
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Install dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          npm ci
+      - name: Run tests, build UI, and capture synthetic evidence
+        run: python scripts/capture_evidence.py
+      - name: Retain verification artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: siem-verification
+          path: .local/evidence/
+          if-no-files-found: warn
+          retention-days: 14

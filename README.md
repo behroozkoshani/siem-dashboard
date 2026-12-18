@@ -80,17 +80,28 @@ Activity is grouped into 48 time buckets. A simple heuristic compares the previo
 Critical alerts are persisted in an outbox immediately. An explicitly started worker checks every two seconds and posts a summary to a user-configured HTTPS webhook. Nothing is sent by default. Notifications include rule, severity, risk, alert ID, and evidence IDs, rather than full raw logs. See the guide before enabling the worker.
 
 ## Results and evidence
-The demo contains **140 synthetic events** and is expected to create **four grouped alerts**, including one critical success-after-failures incident with seven supporting events.
+The recorded verification run imported **140 synthetic events** and created **four grouped alerts**. The critical success-after-failures alert contains **six failed logins followed by one success**. All nine backend tests passed, and the React production build completed successfully.
 
-The backend verification covers authorization, demo detections, correlation windows, host/user separation, late arrivals, duplicate handling, distinct-port counting, parsers, invalid input, search, exports, real loopback UDP/TCP ingestion, and mocked notification delivery. See [validation record](docs/VALIDATION.md).
+| Review item | Documentation or proof |
+| --- | --- |
+| End-to-end project explanation | [Project walkthrough](docs/PROJECT_WALKTHROUGH.md) |
+| Investigation with a recorded event timeline | [Authentication case study](docs/INVESTIGATION.md) |
+| Captured test output, API responses, CSV and input logs | [Evidence index](evidence/README.md) |
+| Environment, timestamps and SHA-256 hashes | [Capture manifest](evidence/recorded-run/manifest.json) |
+| Commands and verification limits | [Validation record](docs/VALIDATION.md) |
+| Repeatable verification on GitHub | [Verify SIEM lab workflow](https://github.com/behroozkoshani/siem-dashboard/actions/workflows/verify.yml) |
 
-To add my own evidence after running the project, I will capture:
-1. The overview showing 140 events.
-2. The four-alert queue.
-3. The critical alert with six failures and one success.
-4. The source-IP pivot and my triage note.
+The capture runner verifies the source-IP pivot, saved triage, CSV export, role restrictions, and replay deduplication. Replaying the exact 140 timestamped events adds zero records and leaves the alert count at four.
 
-No personal screenshots or real-world security findings are claimed in this package.
+These artifacts are actual outputs from an automated run in an isolated Linux environment using synthetic logs. They are not dashboard screenshots or proof of a real attack. I separately verified Windows startup; dashboard screenshots and a personal manual investigation are not claimed here.
+
+To reproduce the capture after installing Python dependencies and running `npm ci`:
+
+```powershell
+.\.venv\Scripts\python.exe scripts/capture_evidence.py
+```
+
+Fresh evidence is written to `.local/evidence`; temporary verification credentials and databases are not published.
 
 ## Defensive takeaways
 - Multiple logs tied by source, user, host, and time are stronger investigation evidence than an isolated failure.

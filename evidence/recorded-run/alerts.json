@@ -1,0 +1,84 @@
+[
+  {
+    "id": 4,
+    "rule_id": "ids-alert",
+    "name": "IDS signature alert",
+    "group_key": "[\"203.0.113.88\", \"lab-web-01\"]",
+    "timestamp": "2026-12-18T03:31:27.000+00:00",
+    "last_seen": "2026-12-18T03:31:27.000+00:00",
+    "severity": "high",
+    "risk": 80,
+    "event_ids": [
+      140
+    ],
+    "status": "open",
+    "note": ""
+  },
+  {
+    "id": 3,
+    "rule_id": "many-ports",
+    "name": "Firewall activity across many ports",
+    "group_key": "[\"203.0.113.44\", \"192.0.2.50\"]",
+    "timestamp": "2026-12-18T03:31:05.000+00:00",
+    "last_seen": "2026-12-18T03:31:09.000+00:00",
+    "severity": "high",
+    "risk": 75,
+    "event_ids": [
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139
+    ],
+    "status": "open",
+    "note": ""
+  },
+  {
+    "id": 2,
+    "rule_id": "success-after-failures",
+    "name": "Successful login after repeated failures",
+    "group_key": "[\"198.51.100.23\", \"lab-admin\", \"lab-linux-01\"]",
+    "timestamp": "2026-12-18T03:30:42.000+00:00",
+    "last_seen": "2026-12-18T03:30:42.000+00:00",
+    "severity": "critical",
+    "risk": 90,
+    "event_ids": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+    ],
+    "status": "open",
+    "note": ""
+  },
+  {
+    "id": 1,
+    "rule_id": "failed-logins",
+    "name": "Repeated failed logins",
+    "group_key": "[\"198.51.100.23\", \"lab-admin\", \"lab-linux-01\"]",
+    "timestamp": "2026-12-18T03:30:12.000+00:00",
+    "last_seen": "2026-12-18T03:30:22.000+00:00",
+    "severity": "high",
+    "risk": 70,
+    "event_ids": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126
+    ],
+    "status": "open",
+    "note": ""
+  }
+]

@@ -1,0 +1,20 @@
+Command: python -m unittest discover -s tests -v
+Captured UTC: 2026-12-18T03:31:31.166723+00:00
+Exit code: 0
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_auth_and_roles (test_siem.SIEMTests.test_auth_and_roles) ... ok
+test_demo_end_to_end (test_siem.SIEMTests.test_demo_end_to_end) ... ok
+test_distinct_ports (test_siem.SIEMTests.test_distinct_ports) ... ok
+test_late_events_and_sequence_direction (test_siem.SIEMTests.test_late_events_and_sequence_direction) ... ok
+test_notification_dedupe_retry (test_siem.SIEMTests.test_notification_dedupe_retry) ... ok
+test_parser_and_input_validation (test_siem.SIEMTests.test_parser_and_input_validation) ... ok
+test_search_export_and_invalid_range (test_siem.SIEMTests.test_search_export_and_invalid_range) ... ok
+test_threshold_grouping_window_dedupe (test_siem.SIEMTests.test_threshold_grouping_window_dedupe) ... ok
+test_udp_and_tcp (test_siem.SIEMTests.test_udp_and_tcp) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.674s
+
+OK

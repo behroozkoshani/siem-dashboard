@@ -1,0 +1,8 @@
+id,timestamp,source,host,source_ip,destination_ip,destination_port,username,event_type,severity,message
+127,2026-12-18T03:30:42.000+00:00,openssh,lab-linux-01,198.51.100.23,192.0.2.50,,lab-admin,auth_success,low,Synthetic successful SSH login after failures
+126,2026-12-18T03:30:22.000+00:00,openssh,lab-linux-01,198.51.100.23,192.0.2.50,,lab-admin,auth_failure,medium,Synthetic failed SSH login
+125,2026-12-18T03:30:12.000+00:00,openssh,lab-linux-01,198.51.100.23,192.0.2.50,,lab-admin,auth_failure,medium,Synthetic failed SSH login
+124,2026-12-18T03:30:02.000+00:00,openssh,lab-linux-01,198.51.100.23,192.0.2.50,,lab-admin,auth_failure,medium,Synthetic failed SSH login
+123,2026-12-18T03:29:52.000+00:00,openssh,lab-linux-01,198.51.100.23,192.0.2.50,,lab-admin,auth_failure,medium,Synthetic failed SSH login
+122,2026-12-18T03:29:42.000+00:00,openssh,lab-linux-01,198.51.100.23,192.0.2.50,,lab-admin,auth_failure,medium,Synthetic failed SSH login
+121,2026-12-18T03:29:32.000+00:00,openssh,lab-linux-01,198.51.100.23,192.0.2.50,,lab-admin,auth_failure,medium,Synthetic failed SSH login
